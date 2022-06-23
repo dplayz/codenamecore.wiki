@@ -23,9 +23,9 @@ Because of [Goldmark Renderer strips the custom HTML code on Markdown pages](htt
 
 [There's a Site Configuration Way to disable it.](https://github.com/dplayz/codenamecore/wiki/Setup#enable-custom-html-code-inside-markdown-page)
 
-You can also add it under `{{< html >}}` shortcode
-Usage: 
-On Page:
+You can also add it under `{{< html >}}` shortcode  
+Usage:  
+On Page:  
 `{{< html >}} < Custom HTML Code Here > {{< /html >}}`   
 
  
