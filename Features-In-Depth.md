@@ -14,6 +14,18 @@ On URL:
 `< Page URL Here>/?display< ID Here >`
  
 **Partial Role:** To get the parameters for the shortcode's Javascript   
-**Shortcode Role:** To get the contents inside shortcode and hide it until the parameter is met.  
+**Shortcode Role:** To get the contents inside shortcode and hide it until the parameter is met.
+
+***
+
+# Custom HTML on Markdown File
+Because of [Goldmark Renderer strips the custom HTML code on Markdown pages](https://stackoverflow.com/a/61292855), this wouldn't work without insane hacks
+
+There's a Site Configuration Way to disable it.
+
+You can also add it under `{{< html >}}` shortcode
+Usage: 
+On Page:
+`{{< html >}} < Custom HTML Code Here > {{< /html >}}`   
 
  
